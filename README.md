@@ -22,11 +22,8 @@ I build production-ready backend services, from high-volume data pipelines to LL
 
 ## 🛠 Tech Stack  
 
-**Languages**  
-![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge)
-
 **Backend & GenAI**  
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![AWS Bedrock](https://img.shields.io/badge/-AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white&style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![AWS Bedrock](https://img.shields.io/badge/-AWS%20Bedrock-FF9900?style=for-the-badge&logo=amazon-aws&logoColor=white)
 
 **Web Scraping & Automation**  
 ![BeautifulSoup](https://img.shields.io/badge/-BeautifulSoup-258BCB?style=for-the-badge) ![Scrapy](https://img.shields.io/badge/-Scrapy-60A839?style=for-the-badge&logo=scrapy&logoColor=white) ![Aiohttp](https://img.shields.io/badge/aiohttp-%232C5bb4.svg?style=for-the-badge&logo=aiohttp&logoColor=white) ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?logo=selenium&logoColor=white&style=for-the-badge) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Requests](https://img.shields.io/badge/-Requests-FF6600?style=for-the-badge)
@@ -44,9 +41,7 @@ I build production-ready backend services, from high-volume data pipelines to LL
 
 ## 📂 Featured Projects 
 
-- [**PUC Monitor**](https://www.linkedin.com/posts/alessandro-gasparetti_python-aws-lambda-activity-7415029576378167297-PN94) – Web monitoring & alert system for tracking changes and sending notifications  
-
-*More projects coming soon – currently organizing repositories to showcase additional work in scraping, automation, and API development*
+- [**PUC Monitor**](https://www.linkedin.com/posts/alessandro-gasparetti_python-aws-lambda-activity-7415029576378167297-PN94) – Web monitoring & alert system for tracking changes and sending notifications
 
 ---
 
@@ -54,5 +49,4 @@ I build production-ready backend services, from high-volume data pipelines to LL
 
 I'm open to collaborations, freelance projects, and interesting opportunities in backend development, cloud systems, and GenAI.
 
-[![GitHub](https://img.shields.io/badge/GitHub-gaspaa-181717?style=for-the-badge&logo=github)](https://github.com/gaspaa)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/alessandro-gasparetti)
